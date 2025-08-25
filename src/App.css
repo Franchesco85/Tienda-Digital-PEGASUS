@@ -1,0 +1,29 @@
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+
+}
+
+/* Cambiar tipografía y colores */
+body {
+  font-family: 'Poppins', sans-serif; /* Nueva fuente */
+  background-color: #f4f4f4; /* Color de fondo */
+  color: #333; /* Color de texto principal */
+}
+
+.nav-item {
+  font-size: 18px;
+  color: white;
+  background-color: #007bff; /* Azul */
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s ease-in-out;
+}
+
+.nav-item:hover {
+  background-color: #0056b3; /* Azul más oscuro */
+  color: #ffcc00; /* Amarillo */
+}
